@@ -1,0 +1,20 @@
+Git
+
+1. A distributed version control system (DVCS) you run locally.
+2. Tracks snapshots of files (commits), supports branching/merging, history, diffing, and offline work.
+3. Installed on your machine (git command).
+
+
+GitHub
+
+1. A web-based hosting/service for Git repositories.
+2. Adds collaboration features: remote hosting, pull requests (PRs), code review, issues, Actions (CI/CD), Pages (static sites), packages, wikis, teams, permissions, etc.
+3. Other hosts exist (GitLab, Bitbucket) — Git is independent of hosting.
+
+Basic Git commands
+Git init- To run the git commands inside a local folder
+Git clone <url>- To create a local copy of a project that already exists remotely
+git commit -m "commited changes" - this make the changes locked
+
+
+
